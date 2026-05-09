@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>PAWTOPIA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Emilys+Candy&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <img src="assets/logo.png" class="logo" alt="Pawtopia Logo">
+        <nav>
+            <ul>
+                <li><a href="index.html" class="btn">Home</a></li>
+                <li><a href="store.html" class="btn">Store</a></li>
+                <li><a href="cart.html" class="btn">Cart</a></li>
+                <li><a href="about.html" class="btn">About</a></li>
+                <li><a href="contact.html" class="btn">Contact </a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+<main>
+    <section class="about-section">
+        <h1>About Pawtopia</h1>
+        <article>
+            <p>Welcome to Pawtopia, your go-to destination for all things pet-related! We are passionate about providing high-quality products, expert guidance, and exceptional service to pet lovers everywhere.</p>
+            <p>Founded with love and dedication, our mission is to ensure your furry friends get the best care, comfort, and happiness they deserve. From nutritious food and stylish accessories to cozy beds and playful toys, we offer a carefully curated selection tailored to every pet’s needs.</p>
+            <p>Join our growing community of pet enthusiasts, and let’s make every moment with your pet special!</p>
+        </article>
+    </section>
+
+    <!-- Dynamic Reviews Section -->
+    <section class="reviews-section">
+        <h2>Customer Reviews</h2>
+        <div id="reviews-container"></div>
+
+        <h3>Leave a Review</h3>
+        <form id="review-form">
+            <input type="text" id="reviewer-name" placeholder="Your Name" required>
+            <textarea id="review-text" placeholder="Write your review..." required></textarea>
+
+            <select id="review-rating">
+                <option value="5">⭐⭐⭐⭐⭐ - Excellent</option>
+                <option value="4">⭐⭐⭐⭐ - Good</option>
+                <option value="3">⭐⭐⭐ - Average</option>
+                <option value="2">⭐⭐ - Poor</option>
+                <option value="1">⭐ - Bad</option>
+            </select>
+            <label for="review-image">Upload an Image:</label>
+
+            <input type="file" id="review-image" accept="image/*">
+
+
+            <button type="submit">Submit Review</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>Copyright © 2025 Pawtopia. All rights reserved.</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

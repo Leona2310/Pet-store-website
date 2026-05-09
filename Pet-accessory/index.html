@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>PAWTOPIA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Emilys+Candy&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <img src="assets/logo.png" class="logo" alt="Pawtopia Logo">
+        <nav>
+            <ul>
+                <li><a href="index.html" class="btn">Home</a></li>
+                <li><a href="store.html" class="btn">Store</a></li>
+                <li><a href="cart.html" class="btn">Cart</a></li>
+                <li><a href="about.html" class="btn">About</a></li>
+                <li><a href="contact.html" class="btn">Contact </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+        <section id="welcome">
+            <div class="welcome-content">
+
+                <!-- Left Side: Welcome Text + Login -->
+                <div class="left-content">
+                    <div class="welcome-text">
+
+                        <h1>Welcome to Pawtopia! 🐾</h1>
+                        <p>A pet paradise filled with fun, fashion, </p>
+
+                        <p>and furry joy! Your pet deserves the best.   </p>
+                        <p>Explore comfy beds, trendy collars, and  </p>
+                        <p>much more – all in one place.</p>
+                       
+
+                    </div>
+
+                    <!-- Login Section -->
+                    <section id="login">
+                        <div class="login-container">
+                            <h2>Login to Your Account</h2>
+                            <form id="login-form" onsubmit="loginUser(event)">
+                                <label for="email">Email:</label>
+                                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                                
+                                <label for="password">Password:</label>
+                                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                                
+                                <button type="submit" class="btn">Login</button>
+                            </form>
+                            <p>Don't have an account? <a href="register.html">Sign up</a></p>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Right Side: Image Grid -->
+                <div class="image-grid">
+                    <img src="C:\Users\leona\Pet-accessory\assets\d15.jpeg" alt="Pet Accessories">
+                    <img src="assets/d14.jpg" alt="Cute Cat">
+                    <img src="C:\Users\leona\Pet-accessory\assets\d17.jpg" alt="Dog">
+                    <img src="assets/instagram-1.jpg" alt="Cat">
+                    <img src="assets/d7.jpg" alt="Cat">
+                    <img src="assets/header.png" alt="Happy Dog">
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Next Page Button -->
+    <div class="next-arrow">
+        <a href="store.html">Next →</a>
+    </div>
+
+   
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright © 2025 Pawtopia. All rights reserved.</p>
+    </footer>
+
+   
+
+    <script src="main.js"></script>
+
+</body>
+</html> 
